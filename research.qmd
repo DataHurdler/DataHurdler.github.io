@@ -32,10 +32,11 @@ format: html
 
 ## Working Papers
 
-1. The Impact of Aging on AI Adoption: Evidence from China. Revised and resubmitted, _China Economic Review_. (with Guofeng Guan and Xiaobo He)
-2. Artificial Intelligence and the Demand for Hours Worked: Theory and Evidence from China (with Guofeng Guan, Xiaobo He, and Chen Sun)
-3. Promotion with Age and Term Limits: Theory
-4. Income Rank and the Valuation of Child Obedience. Submitted. (with Shunyi Yan, Yonghong Zhou, and Qing Yao)
+1. The Impact of Aging on AI Adoption: Evidence from China (with Guofeng Guan and Xiaobo He). Revised and resubmitted, _China Economic Review_.
+2. Artificial Intelligence and the Demand for Hours Worked: Theory and Evidence from China (with Guofeng Guan, Xiaobo He, and Chen Sun).
+3. Income Rank and the Valuation of Child Obedience (with Shunyi Yan, Yonghong Zhou, and Qing Yao).
+4. Promotion with Age and Term Limits: Theory.
+
 
 ## Works in Progress
 1. Weapons Inspection, Strategic Ambiguity, and Conflict
