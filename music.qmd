@@ -13,3 +13,5 @@ This is a list of musical things I do or have done.
 - Quite Nice Quartet (2024-present)
 - [Shooting Star Ocarina](https://www.youtube.com/@ShootingStarOcarina) (2020-present)
 - Iowa Western Community Band (2023-2025)
+
+[Jianpu-ABC Workshop 简谱 ABC 工作坊](./jianpu-abc-workshop/), built by Claude
